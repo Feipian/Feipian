@@ -7,9 +7,7 @@
 *Building reliable pipelines by day, crafting multiplayer worlds and learning languages by night.*
 
 [![Email](https://img.shields.io/badge/Email-superwang0603%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:superwang0603@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-your--username-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@your-channel)
+[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ZhiziKnowHow)
 
 </div>
 
@@ -72,19 +70,6 @@ I'm a Computer Science graduate and backend engineer based in Taiwan, focused on
 | **Auto-Silence Video Accelerator** | Web app that automatically detects and speeds up silent segments in videos for faster editing. | `Python` `Flask` `MoviePy` `FFmpeg` |
 | **Cross-Platform E-Commerce App** | Full-stack mobile & web store with auth, cloud storage, and a containerized REST API. | `Flutter` `Firebase` `ASP.NET Core` `MSSQL` `Docker` |
 | **Custom Minecraft Mining Plugin** | Custom server plugin paired with an automated Python build-and-restart deployment script. | `Java` `Paper 1.21.4` `Python` |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true" />
-</div>
 
 ---
 
